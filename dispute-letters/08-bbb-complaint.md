@@ -1,6 +1,6 @@
 # Document 8 — Better Business Bureau Complaint (file online)
 
-> The BBB takes complaints through its website, not by mail: go to **bbb.org**, search for **"Kia Finance America"** or **"Hyundai Capital America"** (Newport Beach, CA), click "File a Complaint," and paste the text below. You can file a second complaint against **Kia America, Inc.** (Irvine, CA) with the same text. Companies answer BBB complaints publicly, which creates useful pressure and a paper trail.
+> The BBB takes complaints through its website, not by mail: go to **bbb.org**, search for **"Kia Finance America"** or **"Hyundai Capital America"** (Newport Beach, CA), click "File a Complaint," and paste the text below. You can file additional complaints with the same text against **Kia America, Inc.** (Irvine, CA) and — for the threatening phone calls — **Kia of Smithtown** (Smithtown, NY). Companies answer BBB complaints publicly, which creates useful pressure and a paper trail.
 
 ---
 
@@ -11,6 +11,8 @@ On July 7, 2026, I paid my Kia Finance America account in full — $450.00 — b
 Prior to that call, I had attempted to pay this balance through Kia Finance's online payment system. That payment was refused, but I was never notified of the refusal — the only communication I received afterward was another attempt to collect the bill. I acted in good faith at all times and paid the full balance as soon as I understood it was still outstanding.
 
 Despite my payment in full and the representative's express assurance of good standing, Kia Finance America reported my account to Equifax, Experian, and TransUnion as a charge-off — the most damaging notation a credit report can carry. This reporting is inaccurate and misleading under the Fair Credit Reporting Act (15 U.S.C. §§ 1681s-2, 1681i), and the assurance of good standing followed by opposite reporting is a deceptive practice.
+
+In addition, after I returned my leased Kia Telluride (leased from Kia of West Nyack, NY) to Kia of Smithtown, NY, I received repeated phone calls threatening that the police were being called on me over this balance. Threatening criminal action to collect a civil consumer debt is unlawful under New York General Business Law § 601.
 
 I have sent formal disputes to Kia Finance America and to all three credit bureaus. [Update: state whether they responded.]
 

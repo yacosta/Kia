@@ -17,7 +17,7 @@ Attn: Department of Collections / Credit Dispute Department
 P.O. Box 20825
 Fountain Valley, CA 92728
 
-**RE: Direct dispute of inaccurate credit reporting — Account No. [Account Number]**
+**RE: Direct dispute of inaccurate credit reporting — Account No. [Account Number] (vehicle originally leased from Kia of West Nyack, West Nyack, NY)**
 **Sent via certified mail, return receipt requested — Tracking No. [Tracking Number]**
 
 To Whom It May Concern:
@@ -32,6 +32,8 @@ I am writing to formally dispute the "charge-off" status that Kia Finance Americ
 
 3. Despite my payment in full and your representative's express assurance of good standing, Kia Finance America has reported this account to the credit bureaus as a **charge-off**. This reporting is inaccurate, incomplete, and materially misleading, and it is damaging my credit standing.
 
+4. I also note that after I returned my leased Kia Telluride to Kia of Smithtown (Smithtown, NY), I received **repeated telephone calls threatening that the police were being called on me** in connection with this balance. Threatening criminal action to collect a civil consumer debt is unlawful, and I have documented these calls.
+
 **Applicable law:**
 
 - **15 U.S.C. § 1681s-2(a)(1)(A)–(B)** prohibits furnishing information to a consumer reporting agency that you know, or have reasonable cause to believe, is inaccurate — including after a consumer has notified you that the information is inaccurate.
@@ -39,6 +41,7 @@ I am writing to formally dispute the "charge-off" status that Kia Finance Americ
 - **15 U.S.C. § 1681s-2(a)(8)** and **12 C.F.R. § 1022.43** require you to conduct a reasonable investigation of this direct dispute, review all information I provide, and complete your investigation and report the results to me within the time provided in 15 U.S.C. § 1681i(a)(1) — generally **30 days**. If the information is found to be inaccurate or incomplete, you must promptly notify each consumer reporting agency to which you furnished it and provide corrections.
 - **12 U.S.C. §§ 5531 and 5536(a)(1)(B)** (the Consumer Financial Protection Act) prohibit unfair, deceptive, or abusive acts or practices. Assuring a consumer by telephone that a paid account will be held in good standing and then reporting that same account as a charge-off is deceptive and unfair within the meaning of that statute.
 - To the extent this account was handled by any person or entity qualifying as a "debt collector," **15 U.S.C. § 1692e(8)** (the Fair Debt Collection Practices Act) prohibits communicating credit information which is known, or which should be known, to be false, including the failure to communicate that a debt is disputed.
+- **N.Y. General Business Law § 601** prohibits a principal creditor or its agents from using abusive debt-collection practices, including threats of criminal action; the FDCPA likewise prohibits harassment and false threats of arrest or prosecution (**15 U.S.C. §§ 1692d, 1692e(4), (5), (7)**) where a debt collector is involved. The repeated threats that police were being called on me over this $450.00 balance violated these standards.
 
 **I therefore demand that Kia Finance America:**
 

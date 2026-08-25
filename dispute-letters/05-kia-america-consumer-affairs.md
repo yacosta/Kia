@@ -22,7 +22,7 @@ Irvine, CA 92619-2410
 
 To Whom It May Concern:
 
-I am a Kia customer writing to ask Kia America to intervene with its financing partner, Kia Finance America, regarding an inaccurate and deeply unfair charge-off on my credit report.
+I am a Kia customer — I leased a Kia Telluride from Kia of West Nyack (West Nyack, NY) and returned it to Kia of Smithtown (Smithtown, NY) — writing to ask Kia America to intervene with its financing partner, Kia Finance America, and its dealer network regarding an inaccurate and deeply unfair charge-off on my credit report and the abusive collection conduct that accompanied it.
 
 **The facts:**
 
@@ -32,13 +32,16 @@ I am a Kia customer writing to ask Kia America to intervene with its financing p
 
 3. Despite my payment in full and the representative's express assurance, Kia Finance America reported the account to Equifax, Experian, and TransUnion as a **charge-off**, which is now damaging my credit.
 
+4. In addition, after I returned the Telluride to Kia of Smithtown, I received **repeated telephone calls threatening that the police were being called on me** over this balance. Threatening criminal action to collect a civil consumer debt violates New York General Business Law § 601, and being subjected to it as a paying customer was frightening and humiliating.
+
 I have sent formal disputes to Kia Finance America and to all three credit bureaus under the Fair Credit Reporting Act (15 U.S.C. §§ 1681i, 1681s-2) and Regulation V (12 C.F.R. § 1022.43). I am writing to Kia America because this outcome — a customer who paid in full, on the strength of a Kia representative's assurance, punished with the single worst notation a credit report can carry — is not the customer experience the Kia brand promises, and telling a consumer their account will be in good standing while reporting the opposite is a deceptive practice under the Consumer Financial Protection Act (12 U.S.C. §§ 5531, 5536).
 
 **I respectfully request that Kia America:**
 
 1. Escalate this matter to the appropriate executives at Kia Finance America / Hyundai Capital America;
-2. Cause the **charge-off notation to be deleted** from my file at all three credit bureaus, with the account reported as paid in full and in good standing; and
-3. Provide me written confirmation of the correction.
+2. Cause the **charge-off notation to be deleted** from my file at all three credit bureaus, with the account reported as paid in full and in good standing;
+3. Address the threatening collection calls made in connection with this account following the vehicle's return to Kia of Smithtown; and
+4. Provide me written confirmation of the correction.
 
 If this is not resolved within 30 days, I will proceed with complaints to the Consumer Financial Protection Bureau, the New York Attorney General's Consumer Frauds and Protection Bureau, and the Better Business Bureau.
 

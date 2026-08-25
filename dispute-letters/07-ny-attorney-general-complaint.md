@@ -23,7 +23,7 @@ New York, NY 10005
 
 To Whom It May Concern:
 
-I am a New York consumer filing a complaint against **Kia Finance America** (operated by Hyundai Capital America, 4000 MacArthur Blvd., Newport Beach, CA 92660) regarding deceptive conduct and inaccurate credit reporting on account no. [Account Number].
+I am a New York consumer filing a complaint against **Kia Finance America** (operated by Hyundai Capital America, 4000 MacArthur Blvd., Newport Beach, CA 92660) and, with respect to the collection conduct described below, **Kia of Smithtown** (Smithtown, NY), regarding deceptive conduct, inaccurate credit reporting, and unlawful collection threats on account no. [Account Number]. The account arises from a Kia Telluride I leased from **Kia of West Nyack** (West Nyack, NY) and later returned to **Kia of Smithtown**.
 
 **The facts:**
 
@@ -33,15 +33,18 @@ I am a New York consumer filing a complaint against **Kia Finance America** (ope
 
 3. Despite my payment in full and the company's express assurance of good standing, Kia Finance America reported the account to Equifax, Experian, and TransUnion as a **charge-off**, severely damaging my credit.
 
-4. On [date you mailed them], I sent formal disputes to Kia Finance America and to all three credit bureaus. [Update with the outcome: e.g., "The company has not responded" / "The bureaus verified the item without correction."]
+4. After I returned the leased Telluride to Kia of Smithtown, I received **repeated telephone calls threatening that the police were being called on me** in connection with this balance. [List dates/times of the calls and the caller's name or number if known.] These were threats of criminal action over a $450.00 civil consumer balance.
+
+5. On [date you mailed them], I sent formal disputes to Kia Finance America and to all three credit bureaus. [Update with the outcome: e.g., "The company has not responded" / "The bureaus verified the item without correction."]
 
 **I believe this conduct violates:**
 
 - **N.Y. General Business Law § 349** — deceptive acts and practices in the conduct of business: assuring a paying customer of good standing while reporting a charge-off, and refusing an online payment without any notice to the consumer;
+- **N.Y. General Business Law § 601** — prohibited debt-collection practices by a principal creditor or its agents, including the repeated threats of criminal/police action described above;
 - **N.Y. General Business Law Article 25 (§§ 380 et seq.)** — the New York Fair Credit Reporting Act; and
 - The federal **Fair Credit Reporting Act**, 15 U.S.C. §§ 1681s-2 (furnishing inaccurate information) and 1681i, together with **Regulation V, 12 C.F.R. § 1022.43**.
 
-**Relief requested:** I ask that your office contact Kia Finance America and seek (1) deletion of the charge-off notation from my credit file at all three national credit bureaus, with the account reported as paid in full; and (2) written confirmation of the correction to me.
+**Relief requested:** I ask that your office contact Kia Finance America and seek (1) deletion of the charge-off notation from my credit file at all three national credit bureaus, with the account reported as paid in full; (2) written confirmation of the correction to me; and (3) an end to, and review of, the threatening collection calls connected with Kia of Smithtown.
 
 Enclosed are copies of my proof of payment, the relevant credit report entries, and my dispute correspondence. I certify that the statements above are true to the best of my knowledge.
 
