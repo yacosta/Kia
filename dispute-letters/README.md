@@ -8,6 +8,14 @@ Four ready-to-send dispute letters to remove the charge-off that Kia Finance Ame
 | `02-equifax-dispute.md` | Equifax |
 | `03-experian-dispute.md` | Experian |
 | `04-transunion-dispute.md` | TransUnion |
+| `05-kia-america-consumer-affairs.md` | Kia America, Inc. — Consumer Assistance Center (corporate escalation) |
+| `06-kia-america-ceo.md` | President & CEO, Kia America, Inc. (executive escalation) |
+| `07-ny-attorney-general-complaint.md` | NY Attorney General — Consumer Frauds & Protection Bureau |
+| `08-bbb-complaint.md` | Better Business Bureau (filed online — complaint text to paste) |
+
+**Send order:** letters 1–4 go out first, together. Letters 5–6 can go at the same time or a week later. Letter 7 (NY AG) and the BBB complaint are escalations — strongest if filed after the companies fail to fix it, but you may file them immediately if you want maximum pressure.
+
+**Why the NY Attorney General and not a District Attorney:** a DA prosecutes crimes and does not handle individual consumer credit disputes. The AG's Consumer Frauds and Protection Bureau exists for this and forwards complaints to the company for a response. New York law also gives you General Business Law § 349 (deceptive practices) and the New York FCRA (GBL Art. 25, §§ 380 et seq.), both cited in letter 7.
 
 ## Before you mail
 
@@ -37,6 +45,8 @@ Send the Kia letter and the three bureau letters at the same time. The bureaus a
 
 **Fair Debt Collection Practices Act, 15 U.S.C. § 1692e(8)** — Bars debt collectors from reporting credit information they know or should know is false. It's cited conditionally: it fully applies only if a third-party collector (not Kia's own internal department) handled the account.
 
+**New York law (letter 7):** **N.Y. General Business Law § 349** (deceptive acts and practices) and the **New York Fair Credit Reporting Act, GBL Art. 25, §§ 380 et seq.**
+
 ## What to expect, honestly
 
 - If the account was formally charged off **before** July 7, 2026, Kia may respond that "charged off, now paid" is technically accurate history. Your strongest arguments — and the letters lead with them — are that (1) your online payment was refused **without any notice to you**, (2) their representative **expressly told you** the account would be in good standing when you paid, and (3) the current reporting is misleading and incomplete under the FCRA even if some history occurred. The letters demand deletion of the charge-off notation, with full tradeline deletion as the alternative.
@@ -45,8 +55,9 @@ Send the Kia letter and the three bureau letters at the same time. The bureaus a
 ## If they don't fix it within 30 days
 
 1. **File a CFPB complaint** at consumerfinance.gov/complaint (against Kia Finance America and any bureau that "verified" the item). Companies must respond, typically within 15 days, and this is often the fastest path to resolution.
-2. **File with your state Attorney General's** consumer protection division.
-3. **Add a 100-word consumer statement** to your file at each bureau (15 U.S.C. § 1681i(b)) explaining the dispute.
-4. Consider a consumer-rights attorney — FCRA cases are often taken on contingency because the statute awards attorney's fees.
+2. **File with your state Attorney General's** consumer protection division (letter 7 for New York; the online form at ag.ny.gov is fastest).
+3. **File the BBB complaint** (document 8).
+4. **Add a 100-word consumer statement** to your file at each bureau (15 U.S.C. § 1681i(b)) explaining the dispute.
+5. Consider a consumer-rights attorney — FCRA cases are often taken on contingency because the statute awards attorney's fees.
 
 > **Note:** These letters are self-help templates based on federal consumer-protection statutes, not legal advice. State law may provide additional remedies. For personalized advice, consult a consumer-protection attorney.
