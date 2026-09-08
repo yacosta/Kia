@@ -6,13 +6,22 @@ zero-width spaces, word joiners, soft hyphens, bidirectional overrides, and
 Unicode "tag" characters used to hide data. They are invisible on screen but
 can break code, corrupt diffs, defeat search, or smuggle hidden content.
 
-Pure Python standard library. No third-party packages, no network, no service.
+Pure Python standard library. No third-party packages. It fetches a URL only
+when you pass one (via urllib); with files or stdin it does no network I/O.
 Read it before you trust it: everything it does is in this file.
+
+Scope: this detects the invisible-Unicode *text* class of marks only. It does
+NOT detect image watermarks, statistical text watermarks (SynthID-Text and
+similar, which live in word choice, not special characters), or C2PA/Content
+Credentials metadata.
 
 Usage
 -----
     # Report what's present, change nothing (exit 1 if anything is found):
     python3 scripts/strip-invisible-unicode.py --check path/to/file.md
+
+    # Scan a live web page (fetched as raw bytes, then scanned):
+    python3 scripts/strip-invisible-unicode.py --check https://example.com
 
     # Clean to a sibling file (path/to/file.cleaned.md), print a report:
     python3 scripts/strip-invisible-unicode.py path/to/file.md
@@ -25,6 +34,10 @@ Usage
 
     # Several files at once, edited in place:
     python3 scripts/strip-invisible-unicode.py --in-place src/*.py docs/*.md
+
+A web scan reads the raw HTML, so it flags invisible characters anywhere in the
+markup (visible text, attributes, inline scripts). It does not crawl, follow
+links, or fetch a page's images/assets — one URL is one document.
 
 Options
 -------
@@ -57,6 +70,7 @@ from __future__ import annotations
 import argparse
 import sys
 import unicodedata
+import urllib.request
 
 # --- Character classes -------------------------------------------------------
 #
@@ -221,6 +235,26 @@ def _out_path(path: str) -> str:
     return f"{path}.cleaned"
 
 
+_URL_SCHEMES = ("http://", "https://", "file://")
+
+
+def _is_url(arg: str) -> bool:
+    return arg.startswith(_URL_SCHEMES)
+
+
+def _fetch_url(url: str) -> str:
+    """Fetch a URL and return its raw body decoded as UTF-8.
+
+    Uses urllib, which honors HTTP(S)_PROXY environment variables. Bytes are
+    decoded with surrogateescape so no byte is lost or altered before scanning.
+    """
+    req = urllib.request.Request(
+        url, headers={"User-Agent": "strip-invisible-unicode/1.0"}
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:  # noqa: S310
+        return resp.read().decode("utf-8", errors="surrogateescape")
+
+
 def process_stream(args, delete, replace) -> int:
     raw = sys.stdin.buffer.read().decode("utf-8", errors="surrogateescape")
     cleaned, counts = clean_text(raw, delete, replace)
@@ -228,6 +262,28 @@ def process_stream(args, delete, replace) -> int:
         print(format_report(counts, delete, replace), file=sys.stderr)
     if args.check:
         return 1 if counts else 0
+    sys.stdout.buffer.write(cleaned.encode("utf-8", errors="surrogateescape"))
+    return 0
+
+
+def process_url(url: str, args, delete, replace, show_header: bool) -> int:
+    try:
+        raw = _fetch_url(url)
+    except Exception as exc:  # noqa: BLE001 - report any fetch failure and move on
+        print(f"error: cannot fetch {url}: {exc}", file=sys.stderr)
+        return 2
+
+    cleaned, counts = clean_text(raw, delete, replace)
+
+    if not args.quiet:
+        if show_header:
+            print(f"== {url} ==", file=sys.stderr)
+        print(format_report(counts, delete, replace), file=sys.stderr)
+
+    if args.check:
+        return 1 if counts else 0
+
+    # A URL is read-only: emit the cleaned text to stdout (never write remotely).
     sys.stdout.buffer.write(cleaned.encode("utf-8", errors="surrogateescape"))
     return 0
 
@@ -270,7 +326,8 @@ def main(argv=None) -> int:
         description="Strip invisible / zero-width / bidi-control Unicode from text.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
-    p.add_argument("paths", nargs="+", help="file(s) to process, or - for stdin")
+    p.add_argument("paths", nargs="+",
+                   help="file(s) or URL(s) to process, or - for stdin")
     p.add_argument("--check", action="store_true",
                    help="report only; exit 1 if anything is found")
     p.add_argument("--in-place", action="store_true",
@@ -302,10 +359,18 @@ def main(argv=None) -> int:
         print("error: cannot mix stdin (-) with file paths", file=sys.stderr)
         return 2
 
+    if args.in_place and any(_is_url(a) for a in args.paths):
+        print("error: --in-place cannot be used with a URL (read-only source)",
+              file=sys.stderr)
+        return 2
+
     worst = 0
     show_header = len(args.paths) > 1
-    for path in args.paths:
-        rc = process_file(path, args, delete, replace, show_header)
+    for arg in args.paths:
+        if _is_url(arg):
+            rc = process_url(arg, args, delete, replace, show_header)
+        else:
+            rc = process_file(arg, args, delete, replace, show_header)
         worst = max(worst, rc)
     return worst
 
